@@ -76,6 +76,7 @@
      gitFull
      kitty
      emacsPackages.doom
+     gh
    ];
 
   # Some programs need SUID wrappers, can be configured further or are
