@@ -8,12 +8,12 @@
   };
 
   # Compositor Wayland (troque ou descomente conforme o que usar)
-  programs.niri.enable = true;
-  # programs.hyprland = { enable = true; withUWSM = true; };
+  #programs.niri.enable = true;
+  programs.hyprland = { enable = true; withUWSM = true; };
   # programs.sway.enable = true;
 
   # Barra/Shell e Display Manager (escolha apenas um DM se quiser tela de login)
-  # programs.dux-shell.enable = true;
+   programs.dux-shell.enable = true;
   # services.displayManager.ly.enable = true;
   # services.displayManager.sddm = { enable = true; wayland.enable = true; };
 
@@ -38,9 +38,9 @@
   ];
 
   # Compatibilidade com binários externos e rede local (descomente se usar)
-  # services.flatpak.enable = true;
-  # programs.appimage = { enable = true; binfmt = true; };
-  # programs.nix-ld.enable = true;
-  # services.printing.enable = true;
+   services.flatpak.enable = true;
+   programs.appimage = { enable = true; binfmt = true; };
+   programs.nix-ld.enable = true;
+   services.printing.enable = true;
   # services.avahi = { enable = true; nssmdns4 = true; openFirewall = true; };
 }
