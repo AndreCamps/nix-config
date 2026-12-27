@@ -10,4 +10,15 @@
     gnumake
     python3
   ];
+
+  services.tailscale.enable = true;
+  networking.firewall.trustedInterfaces = [ "tailscale0" ];
+
+  services.syncthing = {
+    enable = true;
+    openDefaultPorts = true;
+    user = "andrec";
+    dataDir = "/home/andrec";
+    configDir = "/home/andrec/.config/syncthing";
+  };
 }
