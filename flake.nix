@@ -23,7 +23,7 @@
             home-manager.useGlobalPkgs = true;
             home-manager.useUserPackages = true;
             # Descomente quando criar o arquivo ./home.nix:
-            # home-manager.users.andrec = import ./home.nix;
+             home-manager.users.andrec = import ./home.nix;
           }
 
           # 2. Perfil ESPECÍFICO da máquina
