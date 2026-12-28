@@ -34,7 +34,7 @@
     {
       nixosConfigurations = {
         vm = mkHost "vm";
-        # pc = mkHost "pc";
+        pc = mkHost "pc";
         # notebook = mkHost "notebook";
       };
     };
